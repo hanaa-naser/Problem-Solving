@@ -43,6 +43,8 @@ public class frmHome_Services extends javax.swing.JFrame {
         lblclass = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setTitle("شاشة الخدمات ");
+        setResizable(false);
 
         lblHi.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
         lblHi.setText("اهلا بك في صالون رهام ");
@@ -172,6 +174,7 @@ public class frmHome_Services extends javax.swing.JFrame {
         );
 
         pack();
+        setLocationRelativeTo(null);
     }// </editor-fold>//GEN-END:initComponents
 
     /**
@@ -185,7 +188,7 @@ public class frmHome_Services extends javax.swing.JFrame {
          */
         try {
             for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
-                if ("Nimbus".equals(info.getName())) {
+                if ("windows".equals(info.getName())) {
                     javax.swing.UIManager.setLookAndFeel(info.getClassName());
                     break;
                 }

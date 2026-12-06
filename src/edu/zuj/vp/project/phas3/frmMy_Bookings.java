@@ -42,6 +42,8 @@ public class frmMy_Bookings extends javax.swing.JFrame {
         btnDelet = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setTitle("قائمة الحجوزات ");
+        setResizable(false);
 
         lblBook.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
         lblBook.setText("قائمة حجوزاتي ");
@@ -170,6 +172,7 @@ public class frmMy_Bookings extends javax.swing.JFrame {
         );
 
         pack();
+        setLocationRelativeTo(null);
     }// </editor-fold>//GEN-END:initComponents
 
     private void btnFucharActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnFucharActionPerformed
@@ -178,7 +181,7 @@ public class frmMy_Bookings extends javax.swing.JFrame {
 
     /**
      * @param args the command line arguments
-     */
+//     */
     public static void main(String args[]) {
         /* Set the Nimbus look and feel */
         //<editor-fold defaultstate="collapsed" desc=" Look and feel setting code (optional) ">
@@ -187,7 +190,7 @@ public class frmMy_Bookings extends javax.swing.JFrame {
          */
         try {
             for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
-                if ("Nimbus".equals(info.getName())) {
+                if ("windows".equals(info.getName())) {
                     javax.swing.UIManager.setLookAndFeel(info.getClassName());
                     break;
                 }

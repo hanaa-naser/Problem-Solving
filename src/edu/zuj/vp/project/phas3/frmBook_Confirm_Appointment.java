@@ -43,6 +43,8 @@ public class frmBook_Confirm_Appointment extends javax.swing.JFrame {
         btnbook = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setTitle("حجز و تاكيد موعد ");
+        setResizable(false);
 
         lbladdrs.setFont(new java.awt.Font("Segoe UI", 1, 18)); // NOI18N
         lbladdrs.setText("حجز و تأكيد موعد ");
@@ -152,6 +154,7 @@ public class frmBook_Confirm_Appointment extends javax.swing.JFrame {
         );
 
         pack();
+        setLocationRelativeTo(null);
     }// </editor-fold>//GEN-END:initComponents
 
     /**
@@ -165,7 +168,7 @@ public class frmBook_Confirm_Appointment extends javax.swing.JFrame {
          */
         try {
             for (javax.swing.UIManager.LookAndFeelInfo info : javax.swing.UIManager.getInstalledLookAndFeels()) {
-                if ("Nimbus".equals(info.getName())) {
+                if ("windows".equals(info.getName())) {
                     javax.swing.UIManager.setLookAndFeel(info.getClassName());
                     break;
                 }
